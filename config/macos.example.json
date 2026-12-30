@@ -1,0 +1,17 @@
+{
+  "profile": "macos",
+  "model": "gpt-6.3-astra",
+  "effort": "ultra",
+  "concurrency": 3,
+  "watchdogMinutes": 30,
+  "autoFix": false,
+  "updateSource": true,
+  "sourceRoot": "game-project",
+  "projectRoot": "../pggame-bf20260724",
+  "demos": {
+    "CQ9": "../demo-game/cq9game",
+    "CP": "../demo-game/cpgame",
+    "BG": "../demo-game/bggame"
+  },
+  "extraDirs": []
+}

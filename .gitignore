@@ -1,0 +1,36 @@
+# Runtime data and external game sources
+/game-project/
+/game-project-env-desc/
+/data/
+/covers/
+/logs/
+/reports/
+/work/
+
+# Machine-specific settings
+/config/windows.json
+/config/macos.json
+/config/performance.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Dependencies, generated files and editor state
+node_modules/
+.svn/
+target/
+build/
+out/
+.idea/
+*.iml
+*.class
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

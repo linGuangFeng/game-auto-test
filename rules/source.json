@@ -1,0 +1,52 @@
+{
+  "project": "pggame-bf20260724",
+  "importedAt": "2026-12-29T19:19:59.7880193+08:00",
+  "files": [
+    {
+      "from": ".agents/rules/cq9-selftest.md",
+      "to": "cq9-selftest.md",
+      "sha256": "6F084355254AEB23CE9B18AA3CC8A159923219AFF3E0B1F9DE4004D877D396C5"
+    },
+    {
+      "from": ".agents/rules/bg-selftest.md",
+      "to": "bg-selftest.md",
+      "sha256": "EAF9CB0B2B88B00478FEE3223CDF4CF1020285B2CC03A1B94CFADE4A5C491211"
+    },
+    {
+      "from": ".agents/rules/cp-selftest.md",
+      "to": "cp-selftest.md",
+      "sha256": "5E587E0E730EAEFC4585BFBC25747AE606C76AE641857F39A949DBE9911AD738"
+    },
+    {
+      "from": "AGENTS.md",
+      "to": "references/game-contracts.md",
+      "lines": [
+        "70-122",
+        "129-149",
+        "158-164",
+        "182-207",
+        "216-223",
+        "230-235",
+        "241-242",
+        "244-246",
+        "249-301",
+        "307-308",
+        "323-325",
+        "329-332",
+        "334-350",
+        "354-354"
+      ],
+      "sha256": "6E756EF2060F892AC162E1ED74A9EEAAA8721A54BA5D8D3AAEDB634DC1E5C546"
+    },
+    {
+      "from": ".grok/skills/cp-game-integrate/SKILL.md",
+      "to": "references/cp-protocol.md",
+      "lines": [
+        "15-19",
+        "21-71"
+      ],
+      "sha256": "169A58B696A37D36D3D3695A2E8CB7A82FE3EEE5BF82B5D4E2CC30309E8928AE"
+    }
+  ],
+  "notes": "sha256 对应导入前源文件。规则已去除主机地址、商户标识片段，修订引用路径。摘录的上游资料仅供核对测试依据，保留原文行号。"
+}
